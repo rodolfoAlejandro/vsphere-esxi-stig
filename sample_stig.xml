@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<STIGS>
+  <Rule id="SV-0001">
+    <Title>ESXi Example Rule One</Title>
+    <VulnDiscussion>This rule ensures setting X is configured.</VulnDiscussion>
+    <Fix>
+      <FixText>esxcli system settings advanced set -o /Net/Config -v 1
+esxcli network firewall ruleset set -r vmotion -e true</FixText>
+    </Fix>
+  </Rule>
+  <Rule id="SV-0002">
+    <Title>Other Product Rule</Title>
+    <description>Not ESXi related</description>
+    <FixText>some other product command; another-command --flag</FixText>
+  </Rule>
+</STIGS>
